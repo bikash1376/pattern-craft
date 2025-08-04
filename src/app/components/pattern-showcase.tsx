@@ -100,6 +100,7 @@ export default function PatternShowcase({
           <h2
             className={`text-2xl sm:text-3xl lg:text-4xl font-bold mb-2 transition-colors duration-300 ${isPatternDark ? "text-white" : "text-gray-900 dark:text-gray-50"
               }`}
+              style={{ fontFamily: 'var(--font-instrument-serif' }}
           >
             Pattern Library
           </h2>
